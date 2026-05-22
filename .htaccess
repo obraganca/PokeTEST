@@ -1,0 +1,11 @@
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# assets estáticos — serve direto
+RewriteRule ^public/(.*)$ public/$1 [L]
+
+RewriteRule ^$  app/controllers/PokemonController.php?action=page [QSA,L]
+
+# API
+RewriteRule ^pokemons/?$ app/controllers/PokemonController.php?action=show [QSA,L]

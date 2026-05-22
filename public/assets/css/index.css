@@ -1,0 +1,58 @@
+body{
+    background-image: url(/public/assets/img/thumb-1920-662102.png);
+}
+
+.content{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.pokedex{
+    background-color: white;
+    width: 90%;
+    padding: 2rem;
+    border:solid #020066;
+
+    border-width: 0 0 0.4rem 0.4rem;
+
+    box-shadow: inset 0 0 0 0.3rem #2e2e99;
+}
+
+.add_pokemon{
+    width: 3rem;
+    border: none;
+    background-color: transparent;
+
+}
+
+.add_pokemon img{
+    max-width: 100%;
+
+    cursor: pointer;
+}
+
+.add_pokemon img:hover{
+    transform: rotate(-45deg);
+    transition: transform 0.2s ease-in-out;
+}
+
+.del-pokemon{
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.pokeball-icon{
+    width: 3rem;
+    height: 3rem;
+    object-fit: contain;
+    transition: transform 0.2s ease-in-out;
+}
+
+.pokeball-icon:hover{
+    transform: scale(1.1) rotate(-15deg);
+}
+

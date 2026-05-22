@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Pokemon';
+    src: url('../fonts/Fredoka-VariableFont_wdth,wght.ttf') format('truetype');
+}
+
+body {
+    font-family: 'Pokemon', sans-serif !important;
+    align-items: center;
+}
